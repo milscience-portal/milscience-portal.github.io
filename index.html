@@ -525,7 +525,7 @@
   </section>
 
   <!-- ============================================================ -->
-  <!-- ДАШБОРД: РЕЄСТР 78 НАУКОВИХ ЖУРНАЛІВ (44 UA + 34 INT) -->
+  <!-- ДАШБОРД: РЕЄСТР 82 НАУКОВИХ ЖУРНАЛІВ (44 UA + 38 INT) -->
   <!-- ============================================================ -->
   <section id="hub" class="bg-slate-900 text-white py-16">
     <div class="max-w-7xl mx-auto px-4">
@@ -556,7 +556,7 @@
           <div class="flex flex-wrap gap-1.5 bg-slate-900 p-1.5 rounded-lg border border-slate-700 text-xs">
             <button type="button" id="filterAll" class="px-3 py-1 rounded-md bg-blue-600 text-white font-medium transition cursor-pointer">Всі</button>
             <button type="button" id="filterUa" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Україна (44)</button>
-            <button type="button" id="filterInt" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Зарубіжні (34)</button>
+            <button type="button" id="filterInt" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Зарубіжні (38)</button>
             <button type="button" id="filterFree" class="px-3 py-1 rounded-md text-slate-400 hover:text-emerald-400 transition cursor-pointer">Безкоштовні</button>
           </div>
         </div>
@@ -994,7 +994,7 @@
       lucide.createIcons();
     }
 
-    // === БАЗА 78 НАУКОВИХ ЖУРНАЛІВ (44 UA + 34 INT) ===
+    // === БАЗА 82 НАУКОВИХ ЖУРНАЛІВ (44 UA + 38 INT) ===
     const JOURNALS_DATA = [
       { name: "Військова освіта (Military Education)", founder: "НУОУ", scope: "Військова освіта, підготовка військовослужбовців, воєнна наука", url: "https://znp-vo.nuou.org.ua/index", isUa: true, isFree: true, lang: "Укр / Eng", freq: "2 рази/рік", category: "Фахове «Б»" },
       { name: "Військова наука (Military Science)", founder: "ЦНДІ ЗСУ", scope: "Стратегічні дослідження, розвиток ОВТ, кібербезпека", url: "https://themilitaryscience.com/index.php/journal/about", isUa: true, isFree: true, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
@@ -1075,6 +1075,10 @@
       { name: "IEEE Access", founder: "Канада (громадська благодійна організація IEEE)", scope: "Широко дисциплінарний журнал", url: "https://ieeeaccess.ieee.org/about/", isUa: false, isFree: false, lang: "English", freq: "12 разів/рік", category: "Scopus" },
       { name: "Microelectronic Engineering", founder: "Нідерланди", scope: "Електроніка, фотоніка, MEMS та науки про життя, пов'язані з iMNE", url: "https://www.sciencedirect.com/journal/microelectronic-engineering", isUa: false, isFree: true, lang: "English", freq: "6 разів/рік", category: "Scopus" },
       { name: "AL-ISHLAH: Jurnal Pendidikan", founder: "​​Індонезія", scope: "тенденції змін у навчальних програмах, викладанні, навчанні, політиці та підготовці вчителів з метою розвитку знань з теорії та практики освіти", url: "https://journal.staihubbulwathan.id/index.php/alishlah/index", isUa: false, isFree: false, lang: "English", freq: "4 рази/рік", category: "International" }
+      { name: "Knowledge Management & E-Learning: An International Journal", founder: "Гонконг", scope: "Дослідження в міждисциплінарній галузі управління знаннями та електронного навчання", url: "https://www.kmel-journal.org/ojs/index.php/online-publication/index", isUa: false, isFree: true, lang: "English", freq: "4 рази/рік", category: "Scopus Q1" },
+      { name: "The Australasian Journal of Educational Technology (AJET)", founder: "ASCILITE, Австралазійське товариство комп'ютерів у навчанні у вищій освіті", scope: "Дослідження інтеграції технологій у вищій освіті", url: "https://ajet.org.au/index.php/AJET/index", isUa: false, isFree: true, lang: "English", freq: "6 разів/рік", category: "Scopus Q1" },
+      { name: "International Review of Research in Open and Distributed Learning", founder: "Athabasca University", scope: "Не публікуються статті, що описують виключно педагогічні втручання або опитування щодо педагогічних підходів, якщо вони не містять доказів успішності", url: "https://www.irrodl.org/index.php/irrodl/article/view/4787", isUa: false, isFree: true, lang: "English", freq: "4 рази/рік", category: "Scopus Q1" },
+      { name: "International Journal of Emerging Technologies in Learning (iJET)", founder: "Канада (громадська благодійна організація IEEE)", scope: "Вища освіта (результати досліджень та практичний досвід, отриманий під час розробки та тестування елементів технологій навчання)", url: "https://online-journals.org/index.php/i-jet/article/view/10352", isUa: false, isFree: false, lang: "English", freq: "4 рази/рік", category: "EBSCO, dblp, LearnTechLib" },
     ];
 
     const journalsContainer = document.getElementById('journalsContainer');
