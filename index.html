@@ -525,7 +525,7 @@
   </section>
 
   <!-- ============================================================ -->
-  <!-- ДАШБОРД: РЕЄСТР 82 НАУКОВИХ ЖУРНАЛІВ (44 UA + 38 INT) -->
+  <!-- ДАШБОРД: РЕЄСТР 89 НАУКОВИХ ЖУРНАЛІВ (45 UA + 44 INT) -->
   <!-- ============================================================ -->
   <section id="hub" class="bg-slate-900 text-white py-16">
     <div class="max-w-7xl mx-auto px-4">
@@ -555,8 +555,8 @@
 
           <div class="flex flex-wrap gap-1.5 bg-slate-900 p-1.5 rounded-lg border border-slate-700 text-xs">
             <button type="button" id="filterAll" class="px-3 py-1 rounded-md bg-blue-600 text-white font-medium transition cursor-pointer">Всі</button>
-            <button type="button" id="filterUa" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Україна (44)</button>
-            <button type="button" id="filterInt" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Зарубіжні (38)</button>
+            <button type="button" id="filterUa" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Україна (45)</button>
+            <button type="button" id="filterInt" class="px-3 py-1 rounded-md text-slate-400 hover:text-white transition cursor-pointer">Зарубіжні (44)</button>
             <button type="button" id="filterFree" class="px-3 py-1 rounded-md text-slate-400 hover:text-emerald-400 transition cursor-pointer">Безкоштовні</button>
           </div>
         </div>
@@ -994,7 +994,7 @@
       lucide.createIcons();
     }
 
-    // === БАЗА 82 НАУКОВИХ ЖУРНАЛІВ (44 UA + 38 INT) ===
+    // === БАЗА 89 НАУКОВИХ ЖУРНАЛІВ (45 UA + 44 INT) ===
     const JOURNALS_DATA = [
       { name: "Військова освіта (Military Education)", founder: "НУОУ", scope: "Військова освіта, підготовка військовослужбовців, воєнна наука", url: "https://znp-vo.nuou.org.ua/index", isUa: true, isFree: true, lang: "Укр / Eng", freq: "2 рази/рік", category: "Фахове «Б»" },
       { name: "Військова наука (Military Science)", founder: "ЦНДІ ЗСУ", scope: "Стратегічні дослідження, розвиток ОВТ, кібербезпека", url: "https://themilitaryscience.com/index.php/journal/about", isUa: true, isFree: true, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
@@ -1011,6 +1011,7 @@
       { name: "Проблеми правоохоронної та освітньої діяльності", founder: "КІ НГУ", scope: "Військова освіта, підготовка правоохоронців", url: "https://law-education.kyiv.ua/index.php/journal", isUa: true, isFree: true, lang: "Укр / Eng", freq: "2 рази/рік", category: "Фахове «Б»" },
       { name: "Честь і закон", founder: "НАНГУ", scope: "Службово-бойова діяльність, правовий режим воєнного стану", url: "http://chiz.nangu.edu.ua", isUa: true, isFree: true, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
       { name: "Збірник наукових праць ДНДІ ВС ОВТ", founder: "ДНДІ ВС ОВТ", scope: "Випробування та сертифікація озброєння", url: "https://dndivsovt.com/index.php/journal", isUa: true, isFree: true, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
+      { name: "ScienceRise: Pedagogical Education", founder: "ПП "ТЕХНОЛОГІЧНИЙ ЦЕНТР"", scope: "Педагогічні науки", url: "https://journals.uran.ua/sr_edu/about", isUa: true, isFree: false, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
       { name: "Системи обробки інформації", founder: "ХНУПС", scope: "Радіолокація, цифрова обробка сигналів", url: "https://journal-hnups.com.ua/index.php/soi", isUa: true, isFree: false, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
       { name: "Збірник наукових праць ХНУПС", founder: "ХНУПС", scope: "Збройна боротьба: теорія і забезпечення", url: "https://journal-hnups.com.ua/index.php/zhups", isUa: true, isFree: false, lang: "Укр / Eng", freq: "4 рази/рік", category: "Фахове «Б»" },
       { name: "Вісник НТУ «ХПІ». Серія: Динаміка та міцність машин", founder: "НТУ «ХПІ»", scope: "Статистика, прикладна математика", url: "https://jdsm.khpi.edu.ua/", isUa: true, isFree: true, lang: "Укр / Eng", freq: "2 рази/рік", category: "Фахове «Б»" },
@@ -1058,6 +1059,12 @@
       { name: "Military Psychology", founder: "Springer / APA", scope: "Психологічна підготовка та стійкість військових, бойовий стрес", url: "https://link.springer.com/journal/40779/volumes-and-issues", isUa: false, isFree: false, lang: "English", freq: "6 разів/рік", category: "Scopus / WoS" },
       { name: "Obrana a strategie", founder: "Univ. of Defence (Чехія)", scope: "Безпекові та стратегічні дослідження, оборонна та безпекова політика", url: "https://www.obranaastrategie.cz/en/", isUa: false, isFree: true, lang: "Eng / Cze", freq: "2 рази/рік", category: "Scopus" },
       { name: "Scandinavian Journal of Military Studies", founder: "Данія", scope: "Військова професія, безпека Балтики", url: "https://sjms.nu/", isUa: false, isFree: true, lang: "English", freq: "Open Access", category: "Scopus" },
+      { name: "Journal for the Study of Postsecondary and Tertiary Education (JSPTE)", founder: "Інститут інформаційної науки (ISI), USA", scope: "Питання розвитку вищої та післясередньої освіти, програмами підготовки до вищої освіти", url: "https://www.informingscience.org/Journals/JSPTE/IndexedIn", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "n\i" },
+      { name: "Issues in Informing Science and Information Technology (IISIT)", founder: "Інститут інформаційної науки (ISI), USA", scope: "Питання теорії та практики інформування науки та інформаційних технологій", url: "https://www.informingscience.org/Journals/IISIT/Overview", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "ROAD" },
+      { name: "Journal of Information Technology Education: Discussion Cases (JITE: DC)", founder: "Інститут інформаційної науки (ISI), USA", scope: "публікує обговорювальні кейс-стаді ситуацій, де інформаційні технології відіграють значну роль, url: "https://www.informingscience.org/Journals/JITEDC/Overview", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "EdITLib" },
+      { name: "Informing Science: The International Journal of an Emerging Transdiscipline (InformingSciJ)", founder: "Інститут інформаційної науки (ISI), USA", scope: "різних галузей, включно з технологіями, психологією, наукою про мозок, інформаційною наукою та іншими різноманітними дисциплінами, такі як охорона здоров'я, державне управління та освіта", url: "https://www.informingscience.org/Journals/InformingSciJ/Information", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "Scopus Q2" },
+      { name: "Interdisciplinary Journal of Information, Knowledge, and Management", founder: "Інститут інформаційної науки (ISI), USA", scope: "Статті про використання інформації, знань і інформаційних технологій для покращення прийняття рішень та організаційної ефективності", url: "https://www.informingscience.org/Journals/IJIKM/Articles", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "Scopus Q2" },
+      { name: "Scientific Data", founder: "Springer Nature", scope: "Описи дослідницьких наборів даних та статті з усіх галузей природничих наук, медицини, інженерії та соціальних наук", url: "https://www.nature.com/sdata/aims-and-scope", isUa: false, isFree: false, lang: "English", freq: "Open Access", category: "DORA" },
       { name: "Security and Defence Quarterly", founder: "ASzWoj (Польща)", scope: "Захист держав та організацій від загроз фізичного, цифрового, соціального та геополітичного характеру", url: "https://securityanddefence.pl/", isUa: false, isFree: true, lang: "English", freq: "4 рази/рік", category: "Scopus" },
       { name: "The Journal of Slavic Military Studies", founder: "Taylor & Francis", scope: "Аналіз війн у Центральній та Східній Європі", url: "https://www.tandfonline.com/journals/fslv20", isUa: false, isFree: false, lang: "English", freq: "4 рази/рік", category: "Scopus / WoS" },
       { name: "Journal of Baltic Science Education", founder: "Литва", scope: "Теоретичні, експериментальні та методичні дослідження у галузі освіти та суміжних галузях", url: "https://www.scientiasocialis.lt/jbse/", isUa: false, isFree: false, lang: "English", freq: "6 разів/рік", category: "Scopus Q2" },
